@@ -21,10 +21,18 @@ SXY-APP 是 SXY 的应用与工具集合，包含浏览器扩展、Windows 桌�
 | [Go2 动力学实验室](https://github.com/SXY-APP/go2-dynamics-lab) | 基于本机 MuJoCo 的 Go2 动力学仿真、接触可视化和模型分析桌面工具。 |
 | [Codex Model Switch](https://github.com/SXY-APP/codex-model-switch) | 在 Codex GPT 与 DeepSeek 等模型配置之间进行切换和管理。 |
 | [硬件体检](https://github.com/SXY-APP/hardware-desk) | 查看硬件清单并实时监控温度、风扇、磁盘、电池等状态。 |
+| [轻图 · 图片处理工具](https://github.com/SXY-APP/img-app) | 基于 Qt 与 Pillow 的中文图片批量转换、压缩、缩放与格式处理工具。 |
+| [PDF 编辑器](https://github.com/SXY-APP/pdf-app) | Windows 本地 PDF 预览、文字编辑、拆分、合并和压缩工具。 |
 | [PinShot](https://github.com/SXY-APP/pinshot) | Windows 区域截图、标注与置顶贴图工具。 |
 | [QuickRecorder for Windows](https://github.com/SXY-APP/quickrecorder-windows) | 使用全局快捷键录制屏幕和麦克风，并导出为 MP4。 |
 | [STL GPU 预览器](https://github.com/SXY-APP/stl-viewer-gpu) | Windows 本地 OpenGL 加速的 STL 模型预览与性能分析工具。 |
 | [WebGPT Local](https://github.com/SXY-APP/webgpt-local) | 通过专用 Chrome Profile 和本地桥接访问网页版 ChatGPT 的桌面客户端。 |
+
+## 脚本与开发工具
+
+| 应用 | 简介 |
+| --- | --- |
+| [Twitter/X 视频下载脚本](https://github.com/SXY-APP/twitter-downloader) | 通过已登录的 Chrome 会话采集 X 帖子，并使用 yt-dlp 批量下载视频。 |
 
 ## 使用说明
 
